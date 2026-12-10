@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+# working files produced by the pipeline
+chunks/
+chunks_old/
+extracted.json
+*.tmp
+# source documents and translated outputs
+*.pdf
+*.epub
